@@ -273,11 +273,12 @@
               <h3>OpenProject 취약점 분석 및 제보</h3>
               <p class="subheading">SHA 학술팀 프로젝트</p>
               <p>
-                SHA 학술팀에서 오픈소스 프로젝트 관리 서비스인 OpenProject를 대상으로
-                취약점 분석 및 제보 프로젝트를 진행했습니다. 소스 코드 검토와 사용자 역할별
-                테스트를 통해 프로젝트 간 접근 권한과 회의, 저장된 쿼리, 프로젝트 속성의
-                정보 공개 범위를 분석했습니다. 발견한 문제의 영향과 재현 절차를 정리해
-                총 9건을 제보했으며, 이 중 2건에 대해 CVE가 발급되었습니다.
+                소스 코드 검토와 사용자 역할별 테스트를 통해 프로젝트 간 접근 권한과
+                회의, 저장된 쿼리, 프로젝트 속성의 공개 범위를 분석했습니다.
+                팀이 제보한 10건 중 9건이 보안 권고로 공개됐으며, 이 중 2건에 CVE가 발급됐습니다.
+                나머지 1건은 SSO 계정 연결 정책 개선으로 이어졌습니다. OpenProject 18.1.0부터는
+                새 인증 제공자를 등록할 때 기존 계정 자동 연결 옵션이 기본적으로 꺼져 있습니다.
+                <a href="https://github.com/opf/openproject/blob/release/18.1/docs/release-notes/18-1-0/README.md#remapping-existing-accounts-is-now-an-sso-provider-specific-flag">18.1.0 릴리스 노트</a>
               </p>
             </div>
             <time>2026.03 - 2026.06</time>
